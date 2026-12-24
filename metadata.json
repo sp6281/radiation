@@ -1,0 +1,6 @@
+{
+  "name": "radiation",
+  "description": "Interactive GCSE and A-Level Nuclear Physics laboratory for radiation penetration, ionisation, inverse-square distance experiments, half-life decay curves, and nuclear equations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
